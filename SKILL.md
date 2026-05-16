@@ -7,6 +7,19 @@ description: Searches the web and extracts page content. Use when needing real-t
 
 Search the web and extract full page content via the TinyFish API. Returns complete content with no truncation, author metadata, and published dates.
 
+## When to Use
+
+| Situation | Use TinyFish | Don't use TinyFish |
+|---|---|---|
+| Fetch full page content | `fetch` — returns 5-7x more than alternatives | — |
+| Quick web search | `search` for simple queries | Use Exa for semantic/research queries |
+| Batch fetch ≤10 URLs | `fetch` multiple URLs in one call | — |
+| Fetch PDFs | — | Use Firecrawl (TinyFish returns binary) |
+| Discover all URLs on a site | — | Use Firecrawl `map` |
+| Semantic/neural search | — | Use Exa `search` |
+
+**TinyFish is the best fetcher. Exa is the best searcher. Use both together.**
+
 ## Protocol
 
 ### Web Search
